@@ -14,10 +14,10 @@ Computing and Intelligent Systems
 <a href="https://github.com/alvaroruasan?tab=repositories">
   <img src="https://img.shields.io/badge/Explore_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects"/>
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto: alvarors2006@gmail.com">
   <img src="https://img.shields.io/badge/Contact_Me-4285F4?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Me"/>
 </a>
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/alvaro-ruano-sanchez-0b10872b4/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
