@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+ <div align="center">
 
 # Álvaro R. 👋
 
@@ -6,22 +6,22 @@
 
 **Artificial Intelligence · Data Science · Cybersecurity**
 
-Universidad de Granada · UGR
+Universidad de Granada · UGR  
 Computing and Intelligent Systems
 
-\<br/>
+<br/>
 
-\<a href="[https://github.com/alvaroruasan?tab=repositories](https://github.com/alvaroruasan?tab=repositories)">
-&#x20; \<img src="[https://img.shields.io/badge/Explore_My_Projects-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_My_Projects-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-\<a href="mailto\:YOUR_EMAIL">
-&#x20; \<img src="[https://img.shields.io/badge/Contact_Me-4285F4?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Contact_Me-4285F4?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
-\<a href="YOUR_LINKEDIN_URL">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
+<a href="https://github.com/alvaroruasan?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects"/>
+</a>
+<a href="mailto:YOUR_EMAIL">
+  <img src="https://img.shields.io/badge/Contact_Me-4285F4?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Me"/>
+</a>
+<a href="YOUR_LINKEDIN_URL">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
-\</div>
+</div>
 
 ---
 
@@ -37,39 +37,31 @@ I'm passionate about exploring new technologies, understanding how things work a
 
 ## 🧠 Areas of Interest
 
-| Field                      | Interests                           |
-| :------------------------- | :---------------------------------- |
-| 🤖 Artificial Intelligence | Machine Learning, Computer Vision   |
-| 📊 Data Science            | Data Analysis, Statistical Learning |
-| 🔐 Cybersecurity           | Systems Security, Cryptography      |
+| Field | Interests |
+|:--|:--|
+| 🤖 Artificial Intelligence | Machine Learning, Computer Vision |
+| 📊 Data Science | Data Analysis, Statistical Learning |
+| 🔐 Cybersecurity | Systems Security, Cryptography |
 
 ## 🛠️ Tech Stack
 
 **Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,c,python,java,ruby](https://skillicons.dev/icons?i=cpp,c,python,java,ruby)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,c,python,java,ruby" alt="C++, C, Python, Java, Ruby"/>
+</p>
 
 **Databases & Web Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,react](https://skillicons.dev/icons?i=mysql,react)" />
-\</p>
-
-**Tools & Environment**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux](https://skillicons.dev/icons?i=git,github,vscode,linux)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,react" alt="MySQL, React"/>
+</p>
 
 ## 🎓 Academic Background
 
 **University of Granada | Computer Science Engineering**
 
 *Specialization: Computing and Intelligent Systems*
-
-Academic subjects and acquired foundations:
 
 - **Programming:** Data Structures, Algorithms, Object-Oriented Programming and Software Fundamentals.
 - **Artificial Intelligence:** Introduction to Artificial Intelligence.
@@ -79,19 +71,17 @@ Academic subjects and acquired foundations:
 - **Mathematics:** Calculus, Linear Algebra, Statistics and Logic.
 - **Software Development:** Software Fundamentals and Object-Oriented Design.
 
-## 📈 GitHub
+## 📈 GitHub Statistics
 
-\<div align="center">
-
-\<img src="[https://github-readme-stats.vercel.app/api?username=alvaroruasan&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github](https://github-readme-stats.vercel.app/api?username=alvaroruasan\&show_icons=true\&hide_border=true\&theme=tokyonight\&rank_icon=github)" height="165" /> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=alvaroruasan&layout=compact&hide_border=true&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=alvaroruasan\&layout=compact\&hide_border=true\&theme=tokyonight)" height="165" />
-
-\</div>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=alvaroruasan&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="165" alt="GitHub statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alvaroruasan&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Most used languages"/>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 **Always learning. Always building. Always exploring.** 🚀
 
-\</div>
-
+</div>
