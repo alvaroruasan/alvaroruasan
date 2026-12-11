@@ -1,6 +1,6 @@
  <div align="center">
 
-# Álvaro R. 👋
+# Álvaro Ruano Sánchez. 👋
 
 ### Computer Science Engineering Student
 
