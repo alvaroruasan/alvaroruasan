@@ -71,12 +71,15 @@ I'm passionate about exploring new technologies, understanding how things work a
 - **Mathematics:** Calculus, Linear Algebra, Statistics and Logic.
 - **Software Development:** Software Fundamentals and Object-Oriented Design.
 
-## 📈 GitHub Statistics
+## 🚀 Featured Projects
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alvaroruasan&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="165" alt="GitHub statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alvaroruasan&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Most used languages"/>
-</div>
+### 🧠 [Facial Recognition System](https://github.com/alvaroruasan/Facial-Recognition)
+
+Real-time facial recognition system developed with Python and OpenCV. Detects and identifies known faces through a webcam and automatically records detection timestamps in CSV files.
+
+**Technologies:** Python · OpenCV · NumPy · face_recognition
+
+
 
 ---
 
